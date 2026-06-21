@@ -2,13 +2,13 @@
 
 An online fitness equipment store offering a range of workout products including dumbbells, exercise mats, and additional fitness gear. The store aims to serve customers looking to equip their home gym or enhance their workout routine with quality fitness products.
 
-Source: https://alon-s-gym-8e7115cf.zappy5.app
+Source: https://example.com
 
 ---
 
 ## בנה את חדר הכושר הביתי המושלם — Alon&#39;s gym
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app
+URL: https://example.com
 Description: חנות כושר אונליין מובילה עם משקולות, מזרני אימון וציוד מתקדם. שדרג את האימון שלך עוד היום עם משלוח מהיר עד הבית.
 
 בנה את חדר הכושר הביתי המושלם — Alon's gym
@@ -552,7 +552,7 @@ Description: חנות כושר אונליין מובילה עם משקולות, 
 
 ## הסיפור שמאחורי הציוד שישנה לך את האימון — Alon&#39;s gym
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/about
+URL: https://example.com/about
 Description: גלה את החזון של Alon&#39;s gym – חנות כושר אונליין שמביאה לך ציוד איכותי כמו teo sport power set ו-vo2 f1650. הצטרף למשפחת המתאמנים שלנו.
 
 הסיפור שמאחורי הציוד שישנה לך את האימון — Alon's gym
@@ -957,7 +957,7 @@ Description: גלה את החזון של Alon&#39;s gym – חנות כושר א
 
 ## הפוך כל פינה לזירה שלך עם הציוד הנכון — Alon&#39;s gym
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/training-spaces
+URL: https://example.com/training-spaces
 Description: חללי אימון בהתאמה אישית עם משקולות, מזרנים ופתרונות אחסון חכמים. צור את סביבת האימון האידיאלית שלך עם Alon&#39;s gym – התחל לתכנן עכשיו.
 
 הפוך כל פינה לזירה שלך עם הציוד הנכון — Alon's gym
@@ -1402,7 +1402,7 @@ Description: חללי אימון בהתאמה אישית עם משקולות, מ
 
 ## יש שאלה על teo sport power set? דבר איתנו — Alon&#39;s gym
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/contact
+URL: https://example.com/contact
 Description: צריך עזרה בבחירת משקולות או מזרן אימון? צור קשר עם Alon&#39;s gym – חנות כושר אונליין עם שירות אישי ומהיר. אנחנו פה לכל שאלה.
 
 יש שאלה על teo sport power set? דבר איתנו — Alon's gym
@@ -1780,7 +1780,7 @@ Description: צריך עזרה בבחירת משקולות או מזרן אימ�
 
 ## מוצרים
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - Alon's gym
 
 מוצרים - Alon's gym
@@ -2037,7 +2037,7 @@ Description: המוצרים שלנו - Alon's gym
 
 ## עגלת קניות
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - Alon's gym
@@ -2270,7 +2270,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - Alon's gym
@@ -2689,7 +2689,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - Alon's gym
@@ -2929,7 +2929,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - Alon's gym
@@ -3324,7 +3324,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - Alon's gym
@@ -3581,7 +3581,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - Alon's gym
@@ -3867,7 +3867,7 @@ Alon's gym מחויבת לשביעות רצון לקוחותיה. מדיניות
 
 ## פרטי המוצר
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - Alon's gym
 
 פרטי המוצר - Alon's gym
@@ -4102,7 +4102,7 @@ Description: פרטי המוצר - Alon's gym
 
 ## מוצרים
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - Alon's gym
 
 מוצרים - Alon's gym
@@ -4361,7 +4361,7 @@ Description: מוצרים - Alon's gym
 
 ## מדיניות פרטיות
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4638,7 +4638,7 @@ Alon's gym ("החברה", "אנו", "שלנו") מחויבת להגן על פר�
 
 ## הצהרת נגישות
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4924,7 +4924,7 @@ Alon's gym מחויבת להנגיש את השירותים לכלל הציבור
 
 ## תנאי שימוש
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5229,7 +5229,7 @@ Alon's gym מספקת Sports & Fitness E-commerce דרך האתר. השירות�
 
 ## תודה על פנייתך | Alon's gym
 
-URL: https://alon-s-gym-8e7115cf.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: Alon's gym - תודה על פנייתך | Alon's gym
 
 תודה על פנייתך | Alon's gym

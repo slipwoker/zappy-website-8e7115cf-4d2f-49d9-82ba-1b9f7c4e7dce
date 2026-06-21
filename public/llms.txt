@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://alon-s-gym-8e7115cf.zappy5.app
+https://example.com
 חנות כושר אונליין מובילה עם משקולות, מזרני אימון וציוד מתקדם. שדרג את האימון שלך עוד היום עם משלוח מהיר עד הבית.
 
 ### אודות
-https://alon-s-gym-8e7115cf.zappy5.app/about
+https://example.com/about
 גלה את החזון של Alon&#39;s gym – חנות כושר אונליין שמביאה לך ציוד איכותי כמו teo sport power set ו-vo2 f1650. הצטרף למשפחת המתאמנים שלנו.
 
 ### חללי אימון
-https://alon-s-gym-8e7115cf.zappy5.app/training-spaces
+https://example.com/training-spaces
 חללי אימון בהתאמה אישית עם משקולות, מזרנים ופתרונות אחסון חכמים. צור את סביבת האימון האידיאלית שלך עם Alon&#39;s gym – התחל לתכנן עכשיו.
 
 ### צור קשר
-https://alon-s-gym-8e7115cf.zappy5.app/contact
+https://example.com/contact
 צריך עזרה בבחירת משקולות או מזרן אימון? צור קשר עם Alon&#39;s gym – חנות כושר אונליין עם שירות אישי ומהיר. אנחנו פה לכל שאלה.
 
 ### Products
-https://alon-s-gym-8e7115cf.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - Alon's gym
 
 ### Cart
-https://alon-s-gym-8e7115cf.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://alon-s-gym-8e7115cf.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://alon-s-gym-8e7115cf.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://alon-s-gym-8e7115cf.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://alon-s-gym-8e7115cf.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://alon-s-gym-8e7115cf.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - Alon's gym
 
 ### Category
-https://alon-s-gym-8e7115cf.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - Alon's gym
 
 ### תודה על פנייתך | Alon's gym
-https://alon-s-gym-8e7115cf.zappy5.app/thank-you
+https://example.com/thank-you
 Alon's gym - תודה על פנייתך | Alon's gym
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://alon-s-gym-8e7115cf.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://alon-s-gym-8e7115cf.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://alon-s-gym-8e7115cf.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -97,8 +97,8 @@ Sports & Fitness E-commerce
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://alon-s-gym-8e7115cf.zappy5.app/sitemap.xml
-- Robots: https://alon-s-gym-8e7115cf.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://alon-s-gym-8e7115cf.zappy5.app/llms-full.txt
-- Products (JSON): https://alon-s-gym-8e7115cf.zappy5.app/products.json
-- Products (Google Merchant RSS): https://alon-s-gym-8e7115cf.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
