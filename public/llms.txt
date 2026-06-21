@@ -1,0 +1,104 @@
+# Alon's gym — Generative Engine Optimization Map
+
+> An online fitness equipment store offering a range of workout products including dumbbells, exercise mats, and additional fitness gear. The store aims to serve customers looking to equip their home gym or enhance their workout routine with quality fitness products.
+
+---
+
+## Pages
+
+### בית
+https://alon-s-gym-8e7115cf.zappy5.app
+חנות כושר אונליין מובילה עם משקולות, מזרני אימון וציוד מתקדם. שדרג את האימון שלך עוד היום עם משלוח מהיר עד הבית.
+
+### אודות
+https://alon-s-gym-8e7115cf.zappy5.app/about
+גלה את החזון של Alon&#39;s gym – חנות כושר אונליין שמביאה לך ציוד איכותי כמו teo sport power set ו-vo2 f1650. הצטרף למשפחת המתאמנים שלנו.
+
+### חללי אימון
+https://alon-s-gym-8e7115cf.zappy5.app/training-spaces
+חללי אימון בהתאמה אישית עם משקולות, מזרנים ופתרונות אחסון חכמים. צור את סביבת האימון האידיאלית שלך עם Alon&#39;s gym – התחל לתכנן עכשיו.
+
+### צור קשר
+https://alon-s-gym-8e7115cf.zappy5.app/contact
+צריך עזרה בבחירת משקולות או מזרן אימון? צור קשר עם Alon&#39;s gym – חנות כושר אונליין עם שירות אישי ומהיר. אנחנו פה לכל שאלה.
+
+### Products
+https://alon-s-gym-8e7115cf.zappy5.app/products
+המוצרים שלנו - Alon's gym
+
+### Cart
+https://alon-s-gym-8e7115cf.zappy5.app/cart
+עגלת הקניות שלך
+
+### Checkout
+https://alon-s-gym-8e7115cf.zappy5.app/checkout
+תשלום
+
+### Login
+https://alon-s-gym-8e7115cf.zappy5.app/login
+התחברות לקוחות
+
+### Account
+https://alon-s-gym-8e7115cf.zappy5.app/account
+החשבון שלי
+
+### Order Success
+https://alon-s-gym-8e7115cf.zappy5.app/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://alon-s-gym-8e7115cf.zappy5.app/product/:slug
+פרטי המוצר - Alon's gym
+
+### Category
+https://alon-s-gym-8e7115cf.zappy5.app/category/:slug
+מוצרים - Alon's gym
+
+### תודה על פנייתך | Alon's gym
+https://alon-s-gym-8e7115cf.zappy5.app/thank-you
+Alon's gym - תודה על פנייתך | Alon's gym
+
+## Legal & Policy
+
+### Privacy Policy
+https://alon-s-gym-8e7115cf.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://alon-s-gym-8e7115cf.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://alon-s-gym-8e7115cf.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Alon's gym
+An online fitness equipment store offering a range of workout products including dumbbells, exercise mats, and additional fitness gear. The store aims to serve customers looking to equip their home gym or enhance their workout routine with quality fitness products.
+
+## Target Audience
+- חובבי כושר מתקדמים
+- מאמני כושר אישיים
+- מתחילים בג'ים ביתי
+
+## Industry
+Sports & Fitness E-commerce
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://alon-s-gym-8e7115cf.zappy5.app/sitemap.xml
+- Robots: https://alon-s-gym-8e7115cf.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://alon-s-gym-8e7115cf.zappy5.app/llms-full.txt
+- Products (JSON): https://alon-s-gym-8e7115cf.zappy5.app/products.json
+- Products (Google Merchant RSS): https://alon-s-gym-8e7115cf.zappy5.app/product-feed.xml
